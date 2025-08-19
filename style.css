@@ -1,0 +1,23 @@
+body{
+/*----------------rem--------------------------------*/    
+    font-size: 4rem;
+}
+
+#parentBox{
+    height: 200px;
+    width: 200px;
+    background-color: green;
+    font-size: 20px;
+}
+
+#childBox{
+/*--------------percentage-----------------------------*/    
+    height: 50%;
+    width: 80%;
+    /*width: 30% */
+    background-color: yellow;
+    margin-left: 10%; 
+/*------------em----------------------------------*/
+    font-size: 2em; 
+    width: 4em;   
+}         
